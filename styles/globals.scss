@@ -1,0 +1,43 @@
+:root {
+    --primary-color: #3b82f6;
+    --secondary-color: #f1f5f9;
+    --text-primary: #1e293b;
+    --text-secondary: #64748b;
+    --bg-color: #ffffff;
+    --border-color: #e2e8f0;
+    --hover-color: #f8fafc;
+    // Status Colors
+    --status-arrived: #dcfce7;
+    --status-arrived-text: #166534;
+    --status-pending: #fef9c3;
+    --status-pending-text: #854d0e;
+    --status-completed: #e0f2fe;
+    --status-completed-text: #075985;
+    --status-cancelled: #fee2e2;
+    --status-cancelled-text: #991b1b;
+
+    --sidebar-width: 250px;
+    --sidebar-bg: #f8fafc;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--text-primary);
+    background: var(--bg-color);
+    font-size: 14px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
